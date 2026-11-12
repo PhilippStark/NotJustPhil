@@ -411,6 +411,8 @@
     }
 
     .track-content p { font-size: 0.85rem; color: var(--ink-mid); line-height: 1.7; }
+    .track-content h4 { font-family: 'EB Garamond', serif; font-size: 0.98rem; font-weight: 500; margin: 0.85rem 0 0.15rem; }
+    .track-content p + p { margin-top: 0.5rem; }
 
     .track-tag {
       display: inline-block;
@@ -701,8 +703,8 @@
       <hr class="panel-rule">
 
       <nav class="panel-nav">
-        <a href="#about">About</a>
-        <a href="#documents">Documents</a>
+        <a href="#profile">Profile</a>
+        <a href="#news">Latest News</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#teaching">Teaching</a>
@@ -711,12 +713,6 @@
       </nav>
 
       <hr class="panel-rule">
-
-      <div class="panel-metrics">
-        <div><div class="m-val" id="m-cit">301</div><div class="m-lbl">Citations</div></div>
-        <div><div class="m-val" id="m-h">9</div><div class="m-lbl">h-index</div></div>
-        <div><div class="m-val" id="m-n">15</div><div class="m-lbl">Papers</div></div>
-      </div>
 
       <div class="panel-links">
         <a href="https://github.com/PhilippStark" target="_blank">
@@ -746,59 +742,28 @@
   <!-- ════ MAIN ════ -->
   <main class="main">
 
-    <section id="about">
+    <section id="profile">
       <div class="section-header">
         <span class="section-label">01</span>
-        <h2 class="section-title">About</h2>
+        <h2 class="section-title">Profile</h2>
       </div>
-      <p class="body-text">I am a Postdoctoral Fellow at the Department of Human Geography, Lund University, where I also initiated and manage the <a href="https://hagerstrandlab.se/"><strong>Hägerstrand Lab</strong></a> , a computational research infrastructure supporting AI-driven 
-        and data-intensive projects within the department. My work sits at the intersection of data science and social science, applying machine learning methods to foundational social science questions. 
-        My postdoctoral work focuses on using large-scale administrative register data and deep learning to study labour market dynamics, human capital, and mobility. I am particularly interested in developing 
-        machine learning models that create meaningful (ideally interventional) latent representations that allow out-of-distribution generalization, transportability from study populations to target populations, 
-        complex measurement development, and data simulation. Part of this work is also supported through funding from AI Lund (see my recent 
-        <a href="https://www.ai.lu.se/evenemang/ai-lund-lunch-seminar-tracing-industrial-change-over-time-harmonizing-industry-classifications"><strong>AI Lund Lunch Seminar)</strong></a>.</p>
-	  <p class="body-text">A central question of my research is how computational methods can improve the way we capture, integrate, and analyse heterogeneous data. My work spans the complete data lifecycle, from planning and acquisition over processing, curation, and (FAIR) data management to preserving, analysis and sharing.</p>
-	  <p class="body-text"> My academic interest is guided by the curiosity to understand human systems by combining rigorous scientific design with modern AI methods. I aim to build interpretable, causal, socially actionable models of human systems. </p>
-      <p class="body-text">Before joining Lund University, I completed my doctorate in Computer Science (Dr. rer. nat.) at the University of Tübingen in 2024, where I was based at the Hector Research Institute of Education Sciences and Psychology. My dissertation examined cognitive processing in virtual reality learning environments, combining signal processing, machine learning, and experimental methods. </p>
-
-      <div class="announcements">
-        <div class="ann-header">Latest News</div>
-        <div class="ann-list">
-          <div class="ann-item">
-            <div class="ann-dot"></div>
-            <div><a href="https://hagerstrandlab.se/#inauguration"><strong>Hägerstrand Lab — Inaugural Event</strong></a> <span class="ann-label">Announcement coming</span><br>The formal foundation and launch of the Hägerstrand Lab at Lund University's Department of Human Geography.</div>
-          </div>
-          <div class="ann-item">
-            <div class="ann-dot"></div>
-            <div><a href="https://philippstark.github.io/autumn-school-2026/"><strong>EU-SPRI Autumn School 2026</strong></a><br>Co-organising an EU-SPRI autumn school on science, technology, and innovation policy research.</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-card">
-          <h3>Research Keywords</h3>
-          <p>Machine Learning· Computational Social Science · Representation Learning · Labour Markets · Causal ML · Digital Learning Enviroments · Explainable AI</p>
-        </div>
-        <div class="about-card c2">
-          <h3>The Hägerstrand Lab</h3>
-          <p>A shared intellectual and material space bringing diverse strands of computational research in human geography into meaningful proximity.</p>
-        </div>
-      </div>
+      <p class="body-text">I am an interdisciplinary researcher with a doctorate in computer science from the University of Tübingen. I am a postdoctoral fellow in Human Geography at Lund University, where I co-founded and lead the <a href="https://hagerstrandlab.se/">Hägerstrand Lab</a>. My background in mathematics, cognitive science and the social sciences shapes my approach to research and collaboration.</p>
+      <p class="body-text">I develop and apply machine learning models, with a focus on representation learning and foundation models, to study social phenomena, structures and change. My research brings together register data, text, images, networks and geospatial information to address questions across mobility, regional development, public health and societal transitions.</p>
+      <p class="body-text">My goal is to develop methodologies that integrate machine learning and AI into social-scientific research in a genuinely interdisciplinary way. This means meeting the methodological standards and principles of machine learning while grounding research in social-scientific theory, ontology and the philosophy of science.</p>
     </section>
 
-    <section id="documents">
+    <section id="news">
       <div class="section-header">
         <span class="section-label">02</span>
-        <h2 class="section-title">Documents</h2>
+        <h2 class="section-title">Latest News &amp; Achievements</h2>
       </div>
-      <div class="doc-grid">
-        <a class="doc-card" href="Academic_CV.pdf" target="_blank">
-          <div class="doc-icon">📄</div>
-          <h3>Academic CV</h3>
-          <p>Positions, publications, grants, and service activities.</p>
-          <div class="doc-arrow">View PDF →</div>
-        </a>
+      <div class="announcements">
+        <div class="ann-list">
+          <div class="ann-item"><div class="ann-dot"></div><div><strong>EU-SPRI Autumn School 2026</strong><br>Co-organised and taught at the school on Responsible AI for Science, Technology, Innovation, and Policy in Lund. <a href="https://www.linkedin.com/posts/philipp-stark-research_i-am-very-glad-to-be-part-of-the-organizing-activity-7462507078381658112-eNUT" target="_blank" rel="noopener noreferrer">Read the LinkedIn announcement →</a></div></div>
+          <div class="ann-item"><div class="ann-dot"></div><div><strong>ACM CHI 2026 Honorable Mention</strong><br>Recognised for collaborative research on how avatar appearance shapes perceptions of fairness in AI-based hiring.</div></div>
+          <div class="ann-item"><div class="ann-dot"></div><div><strong>Representation learning research</strong><br>Recent first-author work includes a PAKDD 2026 paper on life trajectories, a preprint on regional opportunity spaces, and an arXiv preprint on Earth-observation representations across wildfires.</div></div>
+          <div class="ann-item"><div class="ann-dot"></div><div><strong>Research funding</strong><br>Principal investigator on an AI Lund project and co-principal investigator on a Crafoord Foundation project studying regional debates on the green transition.</div></div>
+        </div>
       </div>
     </section>
 
@@ -807,58 +772,36 @@
         <span class="section-label">03</span>
         <h2 class="section-title">Research</h2>
       </div>
-      <p class="body-text" style="margin-bottom:1.5rem;">My overarching goal is to understand humans through computational, probabilistic, and complexity-oriented science — connecting micro-level cognitive processes with macro-level social dynamics. My work spans two career phases, now increasingly unified into a single computational framework for modelling human-driven systems.</p>
+      <!-- RESEARCH CONTENT START: generated from research.md -->
+      <p class="body-text" style="margin-bottom:1.5rem;">My research connects computational measurement, representation learning and social-scientific explanation. The following three pillars organise projects that often span more than one area.</p>
       <div class="research-tracks">
-
-        <div class="research-track">
-          <div class="track-bar bar-1"></div>
-          <div class="track-content">
-            <h3>Human Capital &amp; Career Trajectories <span class="track-tag tag-prev">Current</span></h3>
-            <p>Within the NEXUS project — <em>Machine Learning on Register Data</em> — I develop latent representation models of human capital using large-scale Swedish register data (LISA, RAMS, CFAR). Individual careers are encoded with transformer-based sequence models to learn low-dimensional embeddings of skills and career states; a first paper was accepted at PAKDD 2026. A parallel stream addresses temporal harmonization of Swedish industry classifications (with A. Erlström, A. von Borries, M. Grillitsch, O. Hall, A. Sopasakis), producing a latent industry representation currently under preparation for publication. Ongoing work integrates graph-based employer–employee relations and firm transitions to analyse career mobility as a relational process. Together with Yuan Liao and Markus Grillitsch, I also recently started a project combining mobile phone and register data to study inter-firm knowledge connectivity and labour mobility as mechanisms of regional learning and economic transformation.</p>
-          </div>
-        </div>
-
-        <div class="research-track">
-          <div class="track-bar bar-2"></div>
-          <div class="track-content">
-            <h3>Opportunity Structures &amp; Spatial Inequality <span class="track-tag tag-prev">Current</span></h3>
-            <p>This strand examines regional opportunity structures, industrial change, and spatial inequality. A central project develops latent industry representations for studying regional path development — constructing a shared representation space that combines worker mobility, semantic similarity, hierarchical industry structures, and input–output relations. Building on this, the concept of an <em>opportunity space</em> links latent industry structures with region-specific economic compositions, allowing regional development, industry emergence, and industrial decline to be analysed as geometric and relational processes. A complementary project with Lorena Melgaço, Luana X. P. Coelho, and Fabio Schreiber uses three decades of grid-based census data to study racial spatial inequality and urban transformation processes in Brazil, examining how racialized spatial inequalities persist beyond socioeconomic differences.</p>
-          </div>
-        </div>
-
-        <div class="research-track">
-          <div class="track-bar bar-3"></div>
-          <div class="track-content">
-            <h3>AI for Society: Vision Models &amp; Media Analysis <span class="track-tag tag-prev">Current</span></h3>
-            <p>I apply computer vision and large language models to socially grounded questions. Together with Ola Hall, Eva-Charlotte Ekström, and Magnus Jirström (in cooperation with researchers in Addis Ababa), one project applies vision–language models to analyse advertising practices in Ethiopian souk shops — investigating how visual communication strategies relate to local economic conditions, market structures, and informal institutional contexts. A parallel project with Jonathan Friedrich, Melissa Cardona, and Linda Stihl examines institutional adaptation and policy failure in EU textile waste governance through AI-assisted newspaper analysis, tracing discursive shifts and institutional coordination failures across large-scale corpora. This project also serves as a methodological testing ground for integrating LLM-based approaches into theoretically grounded social-scientific text analysis. A third strand uses semantic identification frameworks to study informal institutions in green transition policy texts.</p>
-          </div>
-        </div>
-
-        <div class="research-track">
-          <div class="track-bar bar-4"></div>
-          <div class="track-content">
-            <h3>Causal Machine Learning <span class="track-tag tag-new">Emerging</span></h3>
-            <p>An emerging strand in my agenda is the move from predictive to causal inference in computational social science. Much of contemporary machine learning excels at prediction but remains limited in identifying underlying mechanisms, intervention effects, and transferable causal structures. I am therefore developing causal representation learning and structural causal model approaches that bridge representation learning with interventional inference — producing models that are explanatory and policy-relevant, not just predictively accurate. A concrete application under development (with Ola Hall, Alexandros Sopasakis, and Marina Toger) applies machine learning and satellite imagery to develop longitudinal uncertainty-aware imputation methods for studying the relationship between temperature and health, submitted to the Swedish National Space Agency (Rymdstyrelsen). As a first community-building step, I am planning a workshop on causal machine learning with observational data.</p>
-          </div>
-        </div>
-
-        <div class="research-track">
-          <div class="track-bar bar-5"></div>
-          <div class="track-content">
-            <h3>Virtual Reality, Eye Tracking &amp; Cognition <span class="track-tag tag-prev">PhD Research</span></h3>
-            <p>My doctoral work established VR as an experimental platform for studying learning and cognition. I developed immersive VR classrooms and multimodal data pipelines showing how presentation modes affect attention, mental rotation, memory consolidation, and learning outcomes. A key methodological contribution is the use of eye tracking as a proxy for latent cognitive processes: gaze transition entropy, attention network analyses, and interpretable ML pipelines to infer cognitive load and teaching expertise — published in <em>Scientific Reports</em>, <em>Computers in Human Behavior</em>, <em>IEEE VR</em>, <em>ISMAR</em>, and <em>ETRA</em>.</p>
-          </div>
-        </div>
-
-        <div class="research-track">
-          <div class="track-bar bar-5"></div>
-          <div class="track-content">
-            <h3>Language, Interaction &amp; Teaching Quality <span class="track-tag tag-prev">PhD Research</span></h3>
-            <p>Using large language models and text embeddings to analyse classroom transcripts, I demonstrated how AI can scale qualitative educational research while maintaining interpretability — including GPT-assisted rubric-based scoring and NLP-based interpretability with SHAP values. This work bridges my cognitive science background with my current interests in AI-assisted social science.</p>
-          </div>
-        </div>
-
+        <div class="research-track"><div class="track-bar bar-1"></div><div class="track-content"><h3>Data Capture and Computational Measurement</h3>
+        <p>I develop computational approaches that make information in heterogeneous sources accessible for social-scientific analysis, while retaining the context needed to interpret it.</p>
+        <h4>Local food environments in Ethiopia</h4>
+        <p>With colleagues at Lund University and the Addis Continental Institute of Public Health, I use vision–language models, crowdsourced shop images and survey data to study local food environments in Addis Ababa. The project explores how visual and geographic information can be represented and combined to support public health research.</p>
+        <h4>News, policy and the green transition</h4>
+        <p>Collaborative projects use large newspaper corpora to examine regional debates about the green transition and institutional responses to textile waste. The work combines computational text analysis with social-scientific questions about policy, values and change.</p>
+        </div></div>
+        <div class="research-track"><div class="track-bar bar-2"></div><div class="track-content"><h3>Multimodal and Multiscale Representation Learning</h3>
+        <p>I develop and study representations that connect information across data sources, people, places and time, including register data, text, images, networks and geospatial information.</p>
+        <h4>Life trajectories and mobility</h4>
+        <p>In the NEXUS project, I use Swedish register data and transformer models to represent individual life trajectories and study residential and labour mobility. Related work combines mobile phone and register data to investigate everyday mobility and knowledge connections between firms.</p>
+        <h4>Industries and regional opportunity spaces</h4>
+        <p>A multi-view representation of industries brings together worker mobility, semantic similarity, industry classifications and input–output relations to study regional opportunity spaces and industrial change. I also work on the temporal harmonisation of industry classifications.</p>
+        <h4>Earth observation and transferability</h4>
+        <p>Related work examines how representations from Earth-observation foundation models transfer across wildfires, asking when insights learned in one setting generalise to another.</p>
+        </div></div>
+        <div class="research-track"><div class="track-bar bar-3"></div><div class="track-content"><h3>From Representation to Explanation</h3>
+        <p>I am exploring how learned representations can contribute to social-scientific explanations when combined with theoretical, contextual and causal reasoning.</p>
+        <h4>Causal representation learning for mobility</h4>
+        <p>This developing work investigates causal representation learning for mobility, including an application using public transport data from Paris.</p>
+        <h4>AI, social theory and critical realism</h4>
+        <p>A planned direction asks how representation learning and foundation models might complement social-scientific approaches informed by critical realism. It connects questions about observed patterns to theory, context and underlying mechanisms, while recognising that a learned representation alone does not establish a causal explanation.</p>
+        <h4>Learning, cognition and interaction</h4>
+        <p>My doctoral research combined virtual reality, eye tracking and machine learning to study attention, cognition and learning. Related work uses language models and text representations to analyse classroom interaction and teaching quality.</p>
+        </div></div>
       </div>
+      <!-- RESEARCH CONTENT END -->
     </section>
 
     <section id="publications">
@@ -875,7 +818,7 @@
         <button class="pub-filter-btn" data-filter="older">Earlier</button>
       </div>
 
-      <div class="pub-status" id="pub-status">15 publications · Last updated July 2026</div>
+      <div class="pub-status" id="pub-status">Selected publications and preprints · Updated November 2026</div>
 
       <div id="pub-container"></div>
 
@@ -1003,11 +946,14 @@ document.querySelectorAll('section[id]').forEach(s => navObs.observe(s));
 
 /* ── PUBLICATION DATA ── */
 const PUBS = [
+  {year:'2026',title:'When local gains fail to transfer: Frozen earth-observation embeddings across wildfires',authors:'Stark, P., Sopasakis, A., & Hall, O.',venue:'arXiv preprint',doi:'https://arxiv.org/abs/2609.34602',badge:null,citations:0},
+  {year:'2026',title:'Multi-view representation learning for regional opportunity spaces and industrial path development',authors:'Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M.',venue:'CIRCLE working paper / preprint',doi:'https://swopec.hhs.se/lucirc/abs/lucirc2026_012.htm',badge:null,citations:0},
+  {year:'2026',title:'From scoring to explanations: Evaluating SHAP and LLM rationales for rubric-based teaching quality assessment',authors:'Bueno, I., Bühler, B., Stark, P., et al.',venue:'Findings of ACL 2026',doi:'https://doi.org/10.18653/v1/2026.findings-acl.375',badge:null,citations:0},
   {year:'2026',title:'Using Text-Based Life Trajectories from Swedish Register Data to Predict Residential Mobility with Pretrained Transformers',authors:'Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M.',venue:'PAKDD 2026',booktitle:'Advances in Knowledge Discovery and Data Mining',volume:'16600',pages:'487–498',doi:'https://doi.org/10.1007/978-981-92-1468-6_34',badge:'hot',citations:0},
-  {year:'2026',title:'Skin-Deep Bias: How Avatar Appearance Shapes Perceptions of AI Fairness in Hiring',authors:'Lau, K. H. C., Stark, P., Bozkir, E., & Kasneci, E.',venue:'ACM CHI 2026',doi:null,badge:'hot',citations:1},
+  {year:'2026',title:'Skin-deep bias: How avatar appearances shape perceptions of AI hiring',authors:'Lau, K. H. C., Stark, P., Bozkir, E., & Kasneci, E.',venue:'ACM CHI 2026',doi:'https://doi.org/10.1145/3772318.3790379',badge:'hot',citations:1},
   {year:'2026',title:"How is preservice teachers' gaze during classroom observation connected to their assessments of teaching quality?",authors:'Daltoè, T., Appel, T., Stark, P., et al.',venue:'Learning and Instruction, 101',doi:'https://doi.org/10.1016/j.learninstruc.2025.102260',badge:null,citations:1},
   {year:'2025',title:'Revealing teaching quality through lesson semantics: A GPT-assisted analysis of transcripts',authors:'Göllner, R., Lazarides, R., & Stark, P.',venue:'British Journal of Educational Psychology',doi:'https://doi.org/10.1111/bjep.70001',badge:null,citations:3},
-  {year:'2025',title:'Adaptive Gen-AI Guidance in Virtual Reality: A Multimodal Exploration of Engagement in Neapolitan Pizza-Making',authors:'Lau, K. H. C., Sen, S., Stark, P., Bozkir, E., & Kasneci, E.',venue:'ICMI 2025',doi:'https://doi.org/10.48550/ARXIV.2411.18438',badge:null,citations:10},
+  {year:'2025',title:'Adaptive Gen-AI Guidance in Virtual Reality: A Multimodal Exploration of Engagement in Neapolitan Pizza-Making',authors:'Lau, K. H. C., Sen, S., Stark, P., Bozkir, E., & Kasneci, E.',venue:'ICMI 2025',doi:'https://doi.org/10.1145/3716553.3750760',badge:null,citations:10},
   {year:'2024',title:'Using Gaze Transition Entropy to Detect Classroom Discourse in a Virtual Reality Classroom',authors:'Stark, P., Jung, A. J., Hahn, J.-U., Kasneci, E., & Göllner, R.',venue:'ETRA 2024',doi:'https://doi.org/10.1145/3649902.3653335',badge:null,citations:13},
   {year:'2024',title:'The impact of presentation modes on mental rotation processing: A comparative analysis of eye movements and performance',authors:'Stark, P., Bozkir, E., Sójka, W., Huff, M., Kasneci, E., & Göllner, R.',venue:'Scientific Reports, 14',doi:'https://doi.org/10.1038/s41598-024-60370-6',badge:null,citations:15},
   {year:'2024',title:'Gaze-based attention network analysis in a virtual reality classroom',authors:'Stark, P., Hasenbein, L., Kasneci, E., & Göllner, R.',venue:'MethodsX, 12',doi:'https://doi.org/10.1016/j.mex.2024.102662',badge:null,citations:5},
@@ -1029,8 +975,8 @@ function renderPubs(pubs) {
     html += `<div class="pub-year-group" data-year="${yr}"><div class="pub-year">${yr}</div><div class="pub-list">`;
     byYear[yr].forEach(p => {
       const badge = p.badge ? `<span class="pub-badge ${p.badge === 'hot' ? 'hot' : ''}">${p.venue}</span>` : (p.venue ? `<span class="pub-badge">${p.venue}</span>` : '');
-      const doi   = p.doi   ? `<a class="pub-link" href="${p.doi}" target="_blank">DOI →</a>` : '';
-      const cites = p.citations > 0 ? `<span class="pub-cite">cited ${p.citations}×</span>` : '';
+      const doi   = p.doi   ? `<a class="pub-link" href="${p.doi}" target="_blank">View publication →</a>` : '';
+      const cites = '';
       html += `<div class="pub-item"><span class="pub-title">${p.title} ${badge}</span>${p.authors}${cites}${doi}</div>`;
     });
     html += `</div></div>`;

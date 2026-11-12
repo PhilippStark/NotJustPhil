@@ -1,0 +1,132 @@
+0001: Philipp Stark
+0003: DoctorRer. Nat. Computer Science
+0004: Postdoctoral Fellow - Department of Human Geography, Lund University
+0005: Sölvegatan 10, 223 62 Lund, Sweden
+0008: +49 157 8600 6832 |philipp.stark@keg.lu.se | https://philippstark.github.io/NotJustPhil/
+0009: Academic Positions
+0010: Lund University, Sweden
+0011: University of Tübingen, Germany
+0012: Education
+0013: University of Tübingen, Germany
+0014: Current Projects
+0015: Stark, P., Hall, O., Sopasakis, A., & Grillitsch, M., NEXUS – Machine Learning on Swedish Register Data
+0016: Stark, P., Hall, O., Ekström, E. C., Jirström, M.AI-Powered Store Insights: Analyzing Advertising in Ethiopian Souk Shops using Vision Language Models
+0017: Stark, P., Friedrich, J., Cardona, M. & Stihl, L., Evaluating Adaptation and Policy Failure in EU Textile Waste Governance Using AI-Supported Newspaper Analysis
+0018: Melgaco, L., Coelho, L. X. P., Schreiber, F., & Stark, P.Racial Spatial Inequality and Urban Transformation in Brazil: A Three-Decade Grid-Based Census Analysis of Racial Concentration, Mega-Projects, and Socioeconomic Change
+0019: Stark, P.,& Yuan, L., Causal Machine Learning and Latent Representations in Social Science
+0020: Stark, P., van Borris, A.,Erlström, A., Grillitsch, M., Hall, O., & Sopasakis, A., Temporal Harmonization of Industry Classifications with Swedish Register Datahttps://portal.research.lu.se/en/projects/temporal-harmonization-of-industry-classifications-with-swedish-r
+0021: Funding
+0022: Awarded
+0023: Co-Principal Investigator (Co-PI)Friedrich, J., Jessen, S., Stark, P. (2026)Leveraging Large-Scale Newspaper Data to Uncover Regional Negotiations of the Green Transition in the EU, Crafoord Foundation, Nr 20260836 – SEK 600 000 (~55 000€)
+0024: Co-Principal Investigator (Co-PI)Muraro, V., Jessen, S., Stark, P. (2026)
+0025: Organizing International Keynotes for AI and Innovation Research.
+0026: AI Lund Initiative, Lund University
+0027: Principal Investigator (PI)Stark, P., Erlström, A., Grillitsch, M., Hall, O., Sopasakis, A. (2025)Temporal Harmonization of Industry Classifications with Swedish Register DataAI Lund Initiative, Lund University — SEK 62,391 (~5800€)Project portal: https://portal.research.lu.se/en/projects/temporal-harmonization-of-industry-classifications-with-swedish-r
+0028: Applications and Participation (Ongoing / Submitted)
+0029: Co-ApplicantHall, O., Stark, P., Toger, M., & Sopasakis, A.Calibrated Earth Observation for Climate–Health Attribution: Quantifying Temperature–Mortality and Temperature–Morbidity Relationships in Sweden, 1990–2020Swedish National Space Agency — Utlysning 2026-R
+0030: Participating ResearcherÖsth, J., Dahlberg, M., Stark, P., Hall, O.Migration and Resilience in a Changing World: A Global Spatial Analysis Using Demographic and Remote Sensing Data
+0031: Project Partner HORIZON-CL2-2026-01-TRANSFO-02: Open topic: Strengthening Europe’s social model and sustainable competitiveness through productivityConsortium including Lund University, University of Bologna, Austrian Institute of Technology, Nicolaus Copernicus University, University of Pécs, Charles University
+0032: Rejected
+0033: Co-Principal Investigator (Co-PI)Mattsson, P., Stark, P., Hall, O., Grillitsch, M. Life Trajectories and Rural Renewal: Explaining Entrepreneurial Pathways of Urban-to-Rural Movers Kamprad Family Foundation for Entrepreneurship, Research & Charity
+0034: Project Partner HORIZON-CL2-2025-01-TRANSFO-02Consortium including: University of Bologna, Lund University, Austrian Institute of Technology, Nicolaus Copernicus University, University of Pécs, Charles University
+0035: Selected Publications
+0036: 2026
+0037: Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M. (2026). Using text-based life trajectories from swedish register data to predict residential mobility with pretrained transformers. Advances in Knowledge Discovery and Data Mining, Lecture Notes in Artificial Intelligence (LNAI), 16600. https://doi.org/10.1007/978-981-92-1468-6_34
+0038: Lau, K. H. C., Stark, P., Bozkir, E., & Kasneci, E. (2026). Skin-deep bias: How avatar appearances shape perceptions of AI hiring. Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, Chi ’26. https://doi.org/10.1145/3772318.3790379
+0039: Daltoè, T., Appel, T., Stark, P., Brucker, B., Dreher, A., Fauth, B., Friesen, M., Gerjets, P., Hansen, L., Trautwein, U., & Göllner, R. (2026). How is preservice teachers’ gaze during classroom observation connected to their assessments of teaching quality? A controlled study in screen-based and immersive video environments. Learning and Instruction, 101, Article 102260. https://doi.org/10.1016/j.learninstruc.2025.102260
+0040: Bueno, I., Bühler, B., Stark, P., Fütterer, T., Trautwein, U., Demszky, D., Hill, H., & Kasneci, E. (2026). From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment. In M. Liakata, V. P. Moreira, J. Zhang, & D. Jurgens (Eds.), Findings of the Association for Computational Linguistics: ACL 2026 (pp. 7590–7606). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.findings-acl.375
+0041: 2025
+0042: Göllner, R., Lazarides, R., & Stark, P. (2025). Revealing teaching quality through lesson semantics: A GPT ‐assisted analysis of transcripts. British Journal of Educational Psychology, bjep.70001. https://doi.org/10.1111/bjep.70001
+0043: Lau, K. H. C., Sen, S., Stark, P., Bozkir, E., & Kasneci, E. (2025). Adaptive Gen-AI Guidance in Virtual Reality: A Multimodal Exploration of Engagement in Neapolitan Pizza-Making. Proceedings of the 27th International Conference on Multimodal Interaction, 305–316. https://doi.org/10.1145/3716553.3750760
+0044: 2024
+0045: Stark, P., Jung, A. J., Hahn, J.-U., Kasneci, E., & Göllner, R. (2024). Using Gaze Transition Entropy to Detect Classroom Discourse in a Virtual Reality Classroom. Proceedings of the 2024 Symposium on Eye Tracking Research and Applications, 1–11. https://doi.org/10.1145/3649902.3653335
+0046: Stark, P., Bozkir, E., Sójka, W., Huff, M., Kasneci, E., & Göllner, R. (2024). The impact of presentation modes on mental rotation processing: A comparative analysis of eye movements and performance. Scientific Reports, 14(1), 12329. https://doi.org/10.1038/s41598-024-60370-6
+0047: Stark, P., Hasenbein, L., Kasneci, E., & Göllner, R. (2024). Gaze-based attention network analysis in a virtual reality classroom. MethodsX, 12, 102662. https://doi.org/10.1016/j.mex.2024.102662
+0048: Ferdinand, J., Gao, H., Stark, P., Bozkir, E., Hahn, J.-U., Kasneci, E., & Göllner, R. (2024). The impact of a usefulness intervention on students’ learning achievement in a virtual biology lesson: An eye-tracking-based approach. Learning and Instruction, 90, 101867. https://doi.org/10.1016/j.learninstruc.2023.101867
+0049: Stark, P. (2024). Towards Effective Virtual Reality Learning Environments: Assessment of Information Processing and Learning through Eye Trackinghttp://dx.doi.org/10.15496/publikation-96637
+0050: 2023
+0051: Gao, H., Bozkir, E., Stark, P., Goldberg, P., Meixner, G., Kasneci, E., & Göllner, R. (2023). Detecting Teacher Expertise in an Immersive VR Classroom: Leveraging Fused Sensor Data with Explainable Machine Learning Models. 2023 IEEE International Symposium on Mixed and Augmented Reality (ISMAR), 683–692. https://doi.org/10.1109/ISMAR59233.2023.00083
+0052: Hasenbein, L., Stark, P., Trautwein, U., Gao, H., Kasneci, E., & Göllner, R. (2023). Investigating social comparison behaviour in an immersive virtual reality classroom based on eye‑movement data. Scientific Reports, 13, 14672. https://doi.org/10.1038/s41598‑023‑41704‑2
+0053: Stark, P., Appel, T., Olbrich, M., & Kasneci, E. (2023) Pupil Diameter during Counting Tasks as Potential Baseline for Virtual Reality Experiments. In Proceedings of the 2023 Symposium on Eye Tracking Research and Applications (ETRA ’23). Association for Computing Machinery, New York, USA, 17, 1–7. https://doi.org/10.1145/3588015.3588414
+0054: 2021-22
+0055: Hasenbein, L., Stark, P., Trautwein, U., Queiroz, A. C. M., Bailenson, J., Hahn, J.‑U., & Göllner, R. (2022). Learning with simulated virtual classmates: Effects of social‑related configurations on students’ visual attention and learning experiences in an immersive virtual reality classroom. Computers in Human Behavior, 133, 107282. https://doi.org/10.1016/j.chb.2022.107282
+0056: Bozkir*, E., Stark*, P., Gao, H., Hasenbein, L., Hahn, J.‑U., Kasneci, E., & Göllner, R. (2021). Exploiting Object‑of‑Interest Information to Understand Attention in VR Classrooms. 2021 IEEE Virtual Reality and 3D User Interfaces, 597–605. https://doi.org/10.1109/VR50410.2021.00085(*both authors contributed equally)
+0057: In Preparation
+0058: Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M.,Learning Latent Industry Representations for Regional Opportunity Spaces (in preparation for submission to PNAS, extended abstract accepted to CS2Nordics)
+0059: Stark P., & Grillitsch, M, AI in Social Sciences Research: Theoretical and Methodological Implication(Extended abstract accepted by the Journal of Economic Geography special issue “Advancing Economic GeoAI”)
+0060: Hall, O., & Sopasakis, A, Stark, PWhat Will Burn? TESSERA Embeddings Anticipate FutureWildfire Landscapes.
+0061: Yuan, L., Stark, P, & Grillitsch, M. Daily mobility reveals urban knowledge exposure beyond spatial opportunity
+0062: Stark, P., van Borris, A., Grillitsch, M., Hall, O., & Sopasakis, A., Empirical Evaluation of Temporal Harmonization of Industry Classifications with Swedish Microdata (ready for submission tothe Journal of Official Statistics)
+0063: Stark, P., Hall, O., Ekström, E. C., Jirström, Vision-Language Models for Food Environment Monitoring in Underrepresented Markets: A Pilot Study from Ethiopia(short paper conference submission)
+0064: Selected Presentations
+0065: Organized Workshops
+0066: Stark, P.*& Forsyth, R.*, Workshop on Generative AI Tools in University Education, 2025, Lund University
+0067: Recent Invited Talks
+0068: Stark, P.,Learning from Registers - GeoAI and Mechanism of Machine Learning in the Context of Large-Scale Register Data. Nobel-X 2025 // PhD X 2025. Oslo Metropolitan University.
+0069: Stark, P., Machine Learning for Modeling Dynamics in the Swedish Labor Market, 2025 Mixed Methods Research Conference, Halmstad University
+0070: Stark, P., Eye Tracking in Education Research, Guest Lecturer: 2023 Block Course on Eye Tracking, Chair for Human-Centered Technologies for Learning, Technical University of Munich, Germany
+0071: Recent Talks
+0072: Stark, P. Text-Based Life Trajectories from Swedish Register Data: Predicting Residential Mobility with Pretrained Transformers.Presentation at the Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2026), Hong Kong.
+0073: Stark, P., & Göllner, R.Linking Teachers’ Self-Efficacy with Effective Learning: Testing the Mediational Path Through Classroom Semantics. Symposium contribution at the 13th Congress of the Society for Empirical Educational Research (GEBF 2026), Potsdam, Germany.
+0074: Stark, P., Predicting Household and Workplace Mobility in Sweden from Individual Life Trajectories with Transformers, 2025, Centre for Innovation Research - CIRCLE Research Symposium, Lund University
+0075: Stark, P. Machine Learning for Modeling Dynamics in the Swedish Labor Market – Opportunities and Challenges, 2025, Centre for Innovation Research CIRCLE, Lund University
+0076: Stark, P., Gao, H., Goldberg, P., Bozkir, E., Kasneci, E., Göllner, R., Machine Learning for Analyzing Professional Vision in the Virtual Classroom. Symposium on Classroom Experience in Virtual Reality as an Opportunity for Teacher Education. 2023 GEPF conference (Society for Empirical Educational Research), Essen, Germany
+0077: Stark, P., Hasenbein, L., Bozkir, E., Gao, H., Kasneci, E., The Use of Eye Tracking in Virtual Reality in Educational Research. Symposium on Virtual Realities in Empirical Teaching-Learning Research. 2022 GEPF conference (Society for Empirical Educational Research), Bamberg, Germany
+0078: Teaching Experience
+0079: I have accumulated 723.5 registered (~850 by now) teaching hours in total. My teaching spans quantitative methods, statistics, computer-based data analysis, and research methodology.
+0080: • 2026 Course developmentactivityfor the 30 ECTS course in Spatial Data Science within the free-standing modules of the bachelor’s program in Human Geography.
+0081: • 2026–Research Design and Methods in Development Studies (Master of Science Programme in International Development and Management (LUMID)), Introduction to Quantitative Research (SGEA23,Human Geography, 30 ECTS; UTVC24, Development Studies, 15 ECTS), Bachelor Thesis Preparation Course (SGEK03 Research Methods).
+0082: • 2025 – Bachelor Thesis Preparation Course (SGEK03 Research Methods) [47h]. Introduction to Quantitative Approaches (SGEA23, Human Geography, 30 ECTS; UTVC24, Development Studies, 15 ECTS) [99h].
+0083: • 2023*– Seminar: Quantitative Data Analysis (Evaluation: 1.8).
+0084: • 2022*– Seminar: Computer-based Data Analysis (Evaluation: 1.3). Seminar: Quantitative Data Analysis (Evaluation: 1.1).
+0085: • 2021*– Seminar: Computer-based Data Analysis (Evaluation: 1.6). Seminar: Quantitative Data Analysis (Evaluation: 1.4).
+0086: In addition, I have engaged in non-official PhD supervision in different projects.
+0087: *Responsible for the complete seminar (see attachment for hours).German universities grading scheme: 1.0 - 1.5 (very good); 1.51 - 2.5 (good); 2.51 - 3.5 (satisfactory); 3.51 - 4.0 (sufficient); >4 (not sufficient)
+0088: Pedagogical Training
+0089: 2026Course Development in Higher Education at the Division for Higher Education Development, Lund University (2 weeks)
+0090: 2025Teaching and Learning in Higher Educationat the Division for Higher Education Development, Lund University (2 weeks)
+0091: 2025Teaching and Learning Research Methods in Social Sciences at the Social Science Faculty, Lund University (2 weeks) (to be completed)
+0092: 2019Mathematik Lehren Lernen(Learn to teach mathematics, 2 ETCS)
+0093: Mentoring
+0094: 2022 Bennet Blum, Bachelor thesis in computer science, University of Tübingen
+0095: 2022 Katja Schnitzer, Bachelor thesis in education science, University of Tübingen
+0096: 2021-2022Weronika Sójka was student assistant in my VR project, is now a PhD candidate with the International Max Planck Research School(IMPRS) in Tübingen. I supervised her work on the project.
+0097: Reviewing
+0098: 2026Nature Communication, Computers in Human Behavior Reports, Acta Psychologica, Learning and Motivation
+0099: Computer Science Conferences: ACM WSDM 2027, CVPR 2026 Workshop GAZE, Member of ICMI 2026 Program Committee, ISMAR26
+0100: 2025Acta Psychologica, PLOS Computational Biology, Journal of Human-Computer Interaction, Cerebral Cortex
+0101: Computer Science Conferences: ISMAR 2025 (2 papers), ETRA 2025 (2 short papers), ETRA 2025 GenEAI
+0102: 2024International Journal of Human-Computer Interaction
+0103: Computer Science Conferences: ETRA 2024 ETVIS, AMCIS 2024 Papers, ISMAR 2024 Journal Papers
+0104: Professional Development
+0105: Service and Outreach
+0106: 2026Co-Organizer, EU-SPRI Autumn School (Early Career Research Training)Responsible AI for Science, Technology, Innovation, and PolicyCIRCLE, Lund University, Lund, Sweden (Autumn 2026)
+0107: 2025Interview Committee Member - Assistant Professor in Human Geography with a Focus on (Geo)AI, Regional Development, and Spatial PlanningDepartment of Human Geography, Lund University
+0108: 2024Workshop on Writing a Grand Proposal
+0109: 2024Workshop on Negotiation Skills and Moderation
+0110: 2023-2024 Student volunteer chair, 2024 Eye Tracking Research and Applications (ETRA) conference in Glasgow, England
+0111: 2023Cooperation for science communication in practice, Seminar for Training and Further Education of TeachersStuttgart (for vocational schools), Stuttgart, Germany
+0112: 2022-2023Student volunteer chair and technical support, 2023 Eye Tracking Research and Applications (ETRA)conference in Tübingen, Germany
+0113: 2021-2022 PhD representative, LEAD Graduate School and Research Network
+0114: 2016-2017Erasmus at the University of Manchester in Mathematics
+0115: 2016 BA thesis presentation, Summer School Risky Understanding at the University of North Carolina
+0116: Since 2019 Election worker, Regional and national elections of the Federal Republic of Germany
+0119: Further Experience
+0120: 2019-2020 Academic Tutor, Mathematics in Computer Science, Department of Computer Science, University of Tübingen
+0121: 2017-2019 Research Assistant, Knowledge Construction Department, Leibniz-Institut für Wissensmedien, Tübingen
+0122: 2014-2015 Research Assistant, Empirical Media Research Department, Institute of Media Studies, University of Tübingen
+0123: 2014-2015 Academic Tutor, Introduction to Media Science, Institute of Media Studies, University of Tübingen
+0124: Membership & Affiliations
+0125: Affiliated with the Swedish Competence Centre for Satellite Enabled Social Science Analyticshttps://sesac.se
+0126: Affiliated with AI Lund - An open network for research, education and innovation in the area of Artificial Intelligence at Lund Universityhttps://www.ai.lu.se/philipp-stark(Sweden)
+0127: Associated Member of the Centre for Innovation Research CIRCLE, Lund University (Sweden)
+0128: Affiliated with the Social Science Methods Center – Division: Computational Social Sciencehttps://www.sam.lu.se/en/research/lund-social-science-methods-centre/computational-social-science (Sweden)
+0129: Affiliated with Climate AI Nordicshttps://climateainordics.com/(RISE Research Institutes of Sweden AB, Sweden)
+0130: PhD Candidate in the LEAD Graduate School and Research Network.https://uni-tuebingen.de/en/research/core-research/lead-graduate-school-research-network/
+0131: Associate Member of the Society for Empirical Educational Research (GEPF, Germany)
+0133: References
+0134: Prof. Dr. Ola HallHead of Department, Department of Human GeographyLund University, SwedenEmail: ola.hall@keg.lu.se
+0135: Prof. Dr. Alexandros SopasakisSenior Lecturer (Associate Professor), Department of MathematicsLund University, SwedenEmail: alexandros.sopasakis@math.lth.se
+0136: Prof. Dr. Markus GrillitschProfessor, Department of Human GeographyLund University, SwedenEmail: markus.grillitsch@keg.lu.se
+0137: Prof. Dr. Richard GöllnerProfessor of Educational ResearchUniversity of Potsdam, GermanyEmail: richard.goellner@uni-potsdam.de
+0138: Dr. Jonathan FriedrichJunior ProfessorLeibniz Institute for Research on Society and Space (IRS), Erkner / Brandenburg University of Technology Cottbus–Senftenberg, GermanyEmail: jonathan.friedrich@keg.lu.se
