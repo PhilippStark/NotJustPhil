@@ -1,0 +1,113 @@
+# Philipp Stark
+
+> Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.
+
+- Position: Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab, Department of Human Geography, Lund University, Sweden
+- Lab: [Hägerstrand Lab](https://hagerstrandlab.se/) (co-founder and head)
+- Education: Dr. rer. nat. (Computer Science), 2024, University of Tübingen
+- Research topics: Computational social science; Representation learning; Multi-view representation learning; Foundation models; GeoAI; Earth observation embeddings; Swedish register data; Residential and labour mobility; Regional opportunity spaces and industrial path development; Vision-language models; Local food environments; Causal representation learning; Eye tracking; Virtual reality; Spatial data analysis; Human geography
+- Identity note: Philipp Stark (spelled with two p's) of Lund University, Department of Human Geography; doctorate in computer science from the University of Tübingen (2024) on eye tracking and virtual-reality learning. Not to be confused with the statistician Philip B. Stark (UC Berkeley).
+- Website: https://philippstark.github.io/NotJustPhil/
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0001-6529-1142)
+- [Google Scholar](https://scholar.google.com/citations?user=WewG57wAAAAJ)
+- [Lund University Research Portal](https://portal.research.lu.se/en/persons/philipp-stark)
+- [Lund University Publications (LUP)](https://lup.lub.lu.se/search/person/305a87a8-d3ff-4883-87f7-67a6fc07de30)
+- [GitHub](https://github.com/PhilippStark)
+- [LinkedIn](https://www.linkedin.com/in/philipp-stark-research/)
+- [ResearchGate](https://www.researchgate.net/profile/Philipp-Stark-4)
+
+## Latest news
+
+- **Awarded the five-year Browaldh research stipend** (2026). I am very grateful to have been awarded a competitive personal research stipend from the Handelsbanken research foundations (Jan Wallander and Tom Hedelius Foundation and Tore Browaldh Foundation). From January 2027, it funds five years of my research in human geography at Lund University.
+- **New arXiv preprint: multi-view representation learning for regional opportunity spaces** (2026-12-03). A self-supervised framework that combines worker mobility, production (input–output) and firm-ownership data into a shared latent representation of industries. Applied to three decades of Swedish data, the resulting opportunity-density measure is associated with industry entry, start-ups and lower exit. [arXiv:2612.06239](https://arxiv.org/abs/2612.06239) [Code and data](https://github.com/PhilippStark/LatentIndustryRepresentations)
+- **AI & Data in Social Science Research, Lund University** (2026-12-02). Co-organised this event on what AI and new data can contribute to social-science research, together with the Lund Social Science Methods Centre, SESAC and the Hägerstrand Lab, and presented our work on Ethiopia's local food environments through multimodal foundation models. Thank you to all speakers and participants for the talks and discussions. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:share:7534347260579487744/) [Thank-you post](https://www.linkedin.com/feed/update/urn:li:share:7534335204849811457/)
+- **EU-SPRI Autumn School 2026** (2026). Co-organised and taught at the school on Responsible AI for Science, Technology, Innovation, and Policy in Lund. [LinkedIn announcement](https://www.linkedin.com/posts/philipp-stark-research_i-am-very-glad-to-be-part-of-the-organizing-activity-7462507078381658112-eNUT)
+- **ACM CHI 2026 Honorable Mention** (2026). Recognised for collaborative research on how avatar appearance shapes perceptions of fairness in AI-based hiring. [Paper](https://doi.org/10.1145/3772318.3790379)
+- **Earth-observation embeddings across wildfires** (2026). arXiv preprint testing whether frozen TESSERA and AlphaEarth embeddings that map burned areas well inside one fire still work on a fire elsewhere, and what restores performance when they do not. [arXiv:2609.34602](https://arxiv.org/abs/2609.34602)
+- **Research funding** (2026). Principal investigator on an AI Lund project and co-principal investigator on a Crafoord Foundation project studying regional debates on the green transition.
+
+## Research
+
+My research connects computational measurement, representation learning and social-scientific explanation. The following three pillars organise projects that often span more than one area.
+
+### Data Capture and Computational Measurement
+
+I develop computational approaches that make information in heterogeneous sources accessible for social-scientific analysis, while retaining the context needed to interpret it.
+
+#### Local food environments in Ethiopia
+
+With colleagues at Lund University and the Addis Continental Institute of Public Health, I use vision–language models, crowdsourced shop images and survey data to study local food environments in Addis Ababa. The project explores how visual and geographic information can be represented and combined to support public health research.
+
+#### News, policy and the green transition
+
+Collaborative projects use large newspaper corpora to examine regional debates about the green transition and institutional responses to textile waste. The work combines computational text analysis with social-scientific questions about policy, values and change.
+
+### Multimodal and Multiscale Representation Learning
+
+I develop and study representations that connect information across data sources, people, places and time, including register data, text, images, networks and geospatial information.
+
+#### Life trajectories and mobility
+
+In the NEXUS project, I use Swedish register data and transformer models to represent individual life trajectories and study residential and labour mobility. Related work combines mobile phone and register data to investigate everyday mobility and knowledge connections between firms.
+
+#### Industries and regional opportunity spaces
+
+A multi-view representation of industries brings together worker mobility, semantic similarity, industry classifications, input–output relations and firm ownership to study regional opportunity spaces and industrial change across three decades of Swedish data ([arXiv preprint](https://arxiv.org/abs/2612.06239), [code](https://github.com/PhilippStark/LatentIndustryRepresentations)). I also work on the temporal harmonisation of industry classifications.
+
+#### Earth observation and transferability
+
+Related work examines how representations from Earth-observation foundation models such as TESSERA and AlphaEarth transfer across wildfires, asking when insights learned in one setting generalise to another ([arXiv preprint](https://arxiv.org/abs/2609.34602)).
+
+### From Representation to Explanation
+
+I am exploring how learned representations can contribute to social-scientific explanations when combined with theoretical, contextual and causal reasoning.
+
+#### Causal representation learning for mobility
+
+This developing work investigates causal representation learning for mobility, including an application using public transport data from Paris.
+
+#### AI, social theory and critical realism
+
+A planned direction asks how representation learning and foundation models might complement social-scientific approaches informed by critical realism. It connects questions about observed patterns to theory, context and underlying mechanisms, while recognising that a learned representation alone does not establish a causal explanation.
+
+#### Learning, cognition and interaction
+
+My doctoral research combined virtual reality, eye tracking and machine learning to study attention, cognition and learning. Related work uses language models and text representations to analyse classroom interaction and teaching quality.
+
+## Publications and preprints
+
+Selected list; the full list is on Google Scholar. First-authored work is marked with ★.
+
+- ★ Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M. (2026). [Multi-view representation learning for regional opportunity spaces and industrial path development](https://arxiv.org/abs/2612.06239). *arXiv preprint*. DOI: 10.48550/arXiv.2612.06239. Self-supervised multi-view framework that fuses worker mobility, input–output and firm-ownership data into a shared latent representation of industries, with an opportunity-density measure tested against industry entry, start-ups and exit across three decades of Swedish data. [Code](https://github.com/PhilippStark/LatentIndustryRepresentations) [CIRCLE working paper](https://swopec.hhs.se/lucirc/abs/lucirc2026_012.htm)
+- ★ Stark, P., Sopasakis, A., & Hall, O. (2026). [When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires](https://arxiv.org/abs/2609.34602). *arXiv preprint*. DOI: 10.48550/arXiv.2609.34602. Shows that TESSERA and AlphaEarth embeddings map burned areas well within a fire but lose that advantage on fires in other regions, and identifies when transfer works.
+- Bueno, I., Bühler, B., Stark, P., et al. (2026). [From scoring to explanations: Evaluating SHAP and LLM rationales for rubric-based teaching quality assessment](https://doi.org/10.18653/v1/2026.findings-acl.375). *Findings of ACL 2026*. DOI: 10.18653/v1/2026.findings-acl.375.
+- ★ Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M. (2026). [Using text-based life trajectories from Swedish register data to predict residential mobility with pretrained transformers](https://doi.org/10.1007/978-981-92-1468-6_34). *PAKDD 2026*. DOI: 10.1007/978-981-92-1468-6_34.
+- Lau, K. H. C., Stark, P., Bozkir, E., & Kasneci, E. (2026). [Skin-deep bias: How avatar appearances shape perceptions of AI hiring](https://doi.org/10.1145/3772318.3790379). *ACM CHI 2026 · Honorable Mention*. DOI: 10.1145/3772318.3790379.
+- Daltoè, T., Appel, T., Stark, P., et al. (2026). [How is preservice teachers' gaze during classroom observation connected to their assessments of teaching quality?](https://doi.org/10.1016/j.learninstruc.2025.102260). *Learning and Instruction, 101*. DOI: 10.1016/j.learninstruc.2025.102260.
+- Göllner, R., Lazarides, R., & Stark, P. (2025). [Revealing teaching quality through lesson semantics: A GPT-assisted analysis of transcripts](https://doi.org/10.1111/bjep.70001). *British Journal of Educational Psychology*. DOI: 10.1111/bjep.70001.
+- Lau, K. H. C., Sen, S., Stark, P., Bozkir, E., & Kasneci, E. (2025). [Adaptive Gen-AI guidance in virtual reality: A multimodal exploration of engagement in Neapolitan pizza-making](https://doi.org/10.1145/3716553.3750760). *ICMI 2025*. DOI: 10.1145/3716553.3750760.
+- ★ Stark, P. (2024). [Towards effective virtual reality learning environments: Assessment of information processing and learning through eye tracking](http://dx.doi.org/10.15496/publikation-96637). *Doctoral thesis, University of Tübingen*. DOI: 10.15496/publikation-96637.
+- ★ Stark, P., Jung, A. J., Hahn, J.-U., Kasneci, E., & Göllner, R. (2024). [Using gaze transition entropy to detect classroom discourse in a virtual reality classroom](https://doi.org/10.1145/3649902.3653335). *ETRA 2024*. DOI: 10.1145/3649902.3653335.
+- ★ Stark, P., Bozkir, E., Sójka, W., Huff, M., Kasneci, E., & Göllner, R. (2024). [The impact of presentation modes on mental rotation processing: A comparative analysis of eye movements and performance](https://doi.org/10.1038/s41598-024-60370-6). *Scientific Reports, 14*. DOI: 10.1038/s41598-024-60370-6.
+- ★ Stark, P., Hasenbein, L., Kasneci, E., & Göllner, R. (2024). [Gaze-based attention network analysis in a virtual reality classroom](https://doi.org/10.1016/j.mex.2024.102662). *MethodsX, 12*. DOI: 10.1016/j.mex.2024.102662.
+- Ferdinand, J., Gao, H., Stark, P., et al. (2024). [The impact of a usefulness intervention on students' learning achievement in a virtual biology lesson](https://doi.org/10.1016/j.learninstruc.2023.101867). *Learning and Instruction, 90*. DOI: 10.1016/j.learninstruc.2023.101867.
+- Gao, H., Bozkir, E., Stark, P., et al. (2023). [Detecting teacher expertise in an immersive VR classroom: Leveraging fused sensor data with explainable machine learning models](https://doi.org/10.1109/ISMAR59233.2023.00083). *ISMAR 2023*. DOI: 10.1109/ISMAR59233.2023.00083.
+- Hasenbein, L., Stark, P., Trautwein, U., et al. (2023). [Investigating social comparison behaviour in an immersive virtual reality classroom based on eye-movement data](https://doi.org/10.1038/s41598-023-41704-2). *Scientific Reports, 13*. DOI: 10.1038/s41598-023-41704-2.
+- ★ Stark, P., Appel, T., Olbrich, M., & Kasneci, E. (2023). [Pupil diameter during counting tasks as potential baseline for virtual reality experiments](https://doi.org/10.1145/3588015.3588414). *ETRA 2023*. DOI: 10.1145/3588015.3588414.
+- Hasenbein, L., Stark, P., Trautwein, U., et al. (2022). [Learning with simulated virtual classmates: Effects of social-related configurations on students' visual attention and learning experiences](https://doi.org/10.1016/j.chb.2022.107282). *Computers in Human Behavior, 133*. DOI: 10.1016/j.chb.2022.107282.
+- ★ Bozkir*, E., Stark*, P., Gao, H., et al. (*equal contribution) (2021). [Exploiting object-of-interest information to understand attention in VR classrooms](https://doi.org/10.1109/VR50410.2021.00085). *IEEE VR 2021*. DOI: 10.1109/VR50410.2021.00085.
+
+## Teaching material
+
+- [Understanding the Gini Coefficient](https://philippstark.github.io/NotJustPhil/Understanding%20the%20Gini%20Coefficient.html): interactive explainer
+- [Understanding Moran's I](https://philippstark.github.io/NotJustPhil/Understanding%20Morans%20I.html): interactive explainer on spatial autocorrelation
+
+## Contact
+
+- Email: via the [Lund University Research Portal](https://portal.research.lu.se/en/persons/philipp-stark)
+- Office: Geocentrum I, Sölvegatan 10, 223 62 Lund, Sweden
+
+Last updated: 2026-12-09

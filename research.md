@@ -24,11 +24,11 @@ In the NEXUS project, I use Swedish register data and transformer models to repr
 
 ### Industries and regional opportunity spaces
 
-A multi-view representation of industries brings together worker mobility, semantic similarity, industry classifications and input–output relations to study regional opportunity spaces and industrial change. I also work on the temporal harmonisation of industry classifications.
+A multi-view representation of industries brings together worker mobility, semantic similarity, industry classifications, input–output relations and firm ownership to study regional opportunity spaces and industrial change across three decades of Swedish data ([arXiv preprint](https://arxiv.org/abs/2612.06239), [code](https://github.com/PhilippStark/LatentIndustryRepresentations)). I also work on the temporal harmonisation of industry classifications.
 
 ### Earth observation and transferability
 
-Related work examines how representations from Earth-observation foundation models transfer across wildfires, asking when insights learned in one setting generalise to another.
+Related work examines how representations from Earth-observation foundation models such as TESSERA and AlphaEarth transfer across wildfires, asking when insights learned in one setting generalise to another ([arXiv preprint](https://arxiv.org/abs/2609.34602)).
 
 ## From Representation to Explanation
 

@@ -1,0 +1,153 @@
+[
+  {
+    "year": 2026, "date": "2026-12-03", "type": "preprint", "firstAuthor": true,
+    "title": "Multi-view representation learning for regional opportunity spaces and industrial path development",
+    "authors": "Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M.",
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2612.06239",
+    "doi": "10.48550/arXiv.2612.06239",
+    "summary": "Self-supervised multi-view framework that fuses worker mobility, input–output and firm-ownership data into a shared latent representation of industries, with an opportunity-density measure tested against industry entry, start-ups and exit across three decades of Swedish data.",
+    "links": [
+      { "label": "Code", "url": "https://github.com/PhilippStark/LatentIndustryRepresentations" },
+      { "label": "CIRCLE working paper", "url": "https://swopec.hhs.se/lucirc/abs/lucirc2026_012.htm" }
+    ]
+  },
+  {
+    "year": 2026, "date": "2026-09-28", "type": "preprint", "firstAuthor": true,
+    "title": "When local gains fail to transfer: Frozen Earth-observation embeddings across wildfires",
+    "authors": "Stark, P., Sopasakis, A., & Hall, O.",
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2609.34602",
+    "doi": "10.48550/arXiv.2609.34602",
+    "summary": "Shows that TESSERA and AlphaEarth embeddings map burned areas well within a fire but lose that advantage on fires in other regions, and identifies when transfer works."
+  },
+  {
+    "year": 2026, "type": "conference",
+    "title": "From scoring to explanations: Evaluating SHAP and LLM rationales for rubric-based teaching quality assessment",
+    "authors": "Bueno, I., Bühler, B., Stark, P., et al.",
+    "venue": "Findings of ACL 2026",
+    "url": "https://doi.org/10.18653/v1/2026.findings-acl.375",
+    "doi": "10.18653/v1/2026.findings-acl.375"
+  },
+  {
+    "year": 2026, "type": "conference", "firstAuthor": true, "highlight": true,
+    "title": "Using text-based life trajectories from Swedish register data to predict residential mobility with pretrained transformers",
+    "authors": "Stark, P., Sopasakis, A., Hall, O., & Grillitsch, M.",
+    "venue": "PAKDD 2026",
+    "container": "Advances in Knowledge Discovery and Data Mining (LNCS 16600), pp. 487–498",
+    "url": "https://doi.org/10.1007/978-981-92-1468-6_34",
+    "doi": "10.1007/978-981-92-1468-6_34"
+  },
+  {
+    "year": 2026, "type": "conference", "highlight": true,
+    "title": "Skin-deep bias: How avatar appearances shape perceptions of AI hiring",
+    "authors": "Lau, K. H. C., Stark, P., Bozkir, E., & Kasneci, E.",
+    "venue": "ACM CHI 2026 · Honorable Mention",
+    "url": "https://doi.org/10.1145/3772318.3790379",
+    "doi": "10.1145/3772318.3790379"
+  },
+  {
+    "year": 2026, "type": "article",
+    "title": "How is preservice teachers' gaze during classroom observation connected to their assessments of teaching quality?",
+    "authors": "Daltoè, T., Appel, T., Stark, P., et al.",
+    "venue": "Learning and Instruction, 101",
+    "url": "https://doi.org/10.1016/j.learninstruc.2025.102260",
+    "doi": "10.1016/j.learninstruc.2025.102260"
+  },
+  {
+    "year": 2025, "type": "article",
+    "title": "Revealing teaching quality through lesson semantics: A GPT-assisted analysis of transcripts",
+    "authors": "Göllner, R., Lazarides, R., & Stark, P.",
+    "venue": "British Journal of Educational Psychology",
+    "url": "https://doi.org/10.1111/bjep.70001",
+    "doi": "10.1111/bjep.70001"
+  },
+  {
+    "year": 2025, "type": "conference",
+    "title": "Adaptive Gen-AI guidance in virtual reality: A multimodal exploration of engagement in Neapolitan pizza-making",
+    "authors": "Lau, K. H. C., Sen, S., Stark, P., Bozkir, E., & Kasneci, E.",
+    "venue": "ICMI 2025",
+    "url": "https://doi.org/10.1145/3716553.3750760",
+    "doi": "10.1145/3716553.3750760"
+  },
+  {
+    "year": 2024, "type": "thesis", "firstAuthor": true,
+    "title": "Towards effective virtual reality learning environments: Assessment of information processing and learning through eye tracking",
+    "authors": "Stark, P.",
+    "venue": "Doctoral thesis, University of Tübingen",
+    "url": "http://dx.doi.org/10.15496/publikation-96637",
+    "doi": "10.15496/publikation-96637"
+  },
+  {
+    "year": 2024, "type": "conference", "firstAuthor": true,
+    "title": "Using gaze transition entropy to detect classroom discourse in a virtual reality classroom",
+    "authors": "Stark, P., Jung, A. J., Hahn, J.-U., Kasneci, E., & Göllner, R.",
+    "venue": "ETRA 2024",
+    "url": "https://doi.org/10.1145/3649902.3653335",
+    "doi": "10.1145/3649902.3653335"
+  },
+  {
+    "year": 2024, "type": "article", "firstAuthor": true,
+    "title": "The impact of presentation modes on mental rotation processing: A comparative analysis of eye movements and performance",
+    "authors": "Stark, P., Bozkir, E., Sójka, W., Huff, M., Kasneci, E., & Göllner, R.",
+    "venue": "Scientific Reports, 14",
+    "url": "https://doi.org/10.1038/s41598-024-60370-6",
+    "doi": "10.1038/s41598-024-60370-6"
+  },
+  {
+    "year": 2024, "type": "article", "firstAuthor": true,
+    "title": "Gaze-based attention network analysis in a virtual reality classroom",
+    "authors": "Stark, P., Hasenbein, L., Kasneci, E., & Göllner, R.",
+    "venue": "MethodsX, 12",
+    "url": "https://doi.org/10.1016/j.mex.2024.102662",
+    "doi": "10.1016/j.mex.2024.102662"
+  },
+  {
+    "year": 2024, "type": "article",
+    "title": "The impact of a usefulness intervention on students' learning achievement in a virtual biology lesson",
+    "authors": "Ferdinand, J., Gao, H., Stark, P., et al.",
+    "venue": "Learning and Instruction, 90",
+    "url": "https://doi.org/10.1016/j.learninstruc.2023.101867",
+    "doi": "10.1016/j.learninstruc.2023.101867"
+  },
+  {
+    "year": 2023, "type": "conference",
+    "title": "Detecting teacher expertise in an immersive VR classroom: Leveraging fused sensor data with explainable machine learning models",
+    "authors": "Gao, H., Bozkir, E., Stark, P., et al.",
+    "venue": "ISMAR 2023",
+    "url": "https://doi.org/10.1109/ISMAR59233.2023.00083",
+    "doi": "10.1109/ISMAR59233.2023.00083"
+  },
+  {
+    "year": 2023, "type": "article",
+    "title": "Investigating social comparison behaviour in an immersive virtual reality classroom based on eye-movement data",
+    "authors": "Hasenbein, L., Stark, P., Trautwein, U., et al.",
+    "venue": "Scientific Reports, 13",
+    "url": "https://doi.org/10.1038/s41598-023-41704-2",
+    "doi": "10.1038/s41598-023-41704-2"
+  },
+  {
+    "year": 2023, "type": "conference", "firstAuthor": true,
+    "title": "Pupil diameter during counting tasks as potential baseline for virtual reality experiments",
+    "authors": "Stark, P., Appel, T., Olbrich, M., & Kasneci, E.",
+    "venue": "ETRA 2023",
+    "url": "https://doi.org/10.1145/3588015.3588414",
+    "doi": "10.1145/3588015.3588414"
+  },
+  {
+    "year": 2022, "type": "article",
+    "title": "Learning with simulated virtual classmates: Effects of social-related configurations on students' visual attention and learning experiences",
+    "authors": "Hasenbein, L., Stark, P., Trautwein, U., et al.",
+    "venue": "Computers in Human Behavior, 133",
+    "url": "https://doi.org/10.1016/j.chb.2022.107282",
+    "doi": "10.1016/j.chb.2022.107282"
+  },
+  {
+    "year": 2021, "type": "conference", "firstAuthor": true,
+    "title": "Exploiting object-of-interest information to understand attention in VR classrooms",
+    "authors": "Bozkir*, E., Stark*, P., Gao, H., et al. (*equal contribution)",
+    "venue": "IEEE VR 2021",
+    "url": "https://doi.org/10.1109/VR50410.2021.00085",
+    "doi": "10.1109/VR50410.2021.00085"
+  }
+]

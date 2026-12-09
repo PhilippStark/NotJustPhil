@@ -1,0 +1,166 @@
+{
+  "_comment": "Who Philipp is, in machine-readable form. build-site.js turns this into the JSON-LD in index.html, the news list and llms.txt. Edit facts here, then run: node build-site.js",
+  "site": "https://philippstark.github.io/NotJustPhil/",
+  "orcid": "https://orcid.org/0000-0001-6529-1142",
+  "name": "Philipp Stark",
+  "givenName": "Philipp",
+  "familyName": "Stark",
+  "honorificPrefix": "Dr. rer. nat.",
+  "jobTitle": "Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab",
+  "summary": "Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.",
+  "disambiguation": "Philipp Stark (spelled with two p's) of Lund University, Department of Human Geography; doctorate in computer science from the University of Tübingen (2024) on eye tracking and virtual-reality learning. Not to be confused with the statistician Philip B. Stark (UC Berkeley).",
+  "image": "photo.jpg",
+  "worksFor": {
+    "name": "Lund University",
+    "department": "Department of Human Geography",
+    "ror": "https://ror.org/012a77v79",
+    "url": "https://www.lunduniversity.lu.se/"
+  },
+  "lab": {
+    "name": "Hägerstrand Lab",
+    "url": "https://hagerstrandlab.se/",
+    "role": "Co-founder and head"
+  },
+  "alumniOf": {
+    "name": "University of Tübingen",
+    "ror": "https://ror.org/03a1kwz48",
+    "degree": "Dr. rer. nat. (Computer Science), 2024"
+  },
+  "address": {
+    "streetAddress": "Geocentrum I, Sölvegatan 10",
+    "postalCode": "223 62",
+    "addressLocality": "Lund",
+    "addressCountry": "SE"
+  },
+  "knowsAbout": [
+    "Computational social science",
+    "Representation learning",
+    "Multi-view representation learning",
+    "Foundation models",
+    "GeoAI",
+    "Earth observation embeddings",
+    "Swedish register data",
+    "Residential and labour mobility",
+    "Regional opportunity spaces and industrial path development",
+    "Vision-language models",
+    "Local food environments",
+    "Causal representation learning",
+    "Eye tracking",
+    "Virtual reality",
+    "Spatial data analysis",
+    "Human geography"
+  ],
+  "profiles": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=WewG57wAAAAJ"
+    },
+    {
+      "label": "Lund University Research Portal",
+      "url": "https://portal.research.lu.se/en/persons/philipp-stark"
+    },
+    {
+      "label": "Lund University Publications (LUP)",
+      "url": "https://lup.lub.lu.se/search/person/305a87a8-d3ff-4883-87f7-67a6fc07de30"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/PhilippStark"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/philipp-stark-research/"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Philipp-Stark-4"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026",
+      "title": "Awarded the five-year Browaldh research stipend",
+      "text": "I am very grateful to have been awarded a competitive personal research stipend from the Handelsbanken research foundations (Jan Wallander and Tom Hedelius Foundation and Tore Browaldh Foundation). From January 2027, it funds five years of my research in human geography at Lund University.",
+      "links": []
+    },
+    {
+      "date": "2026-12-03",
+      "title": "New arXiv preprint: multi-view representation learning for regional opportunity spaces",
+      "text": "A self-supervised framework that combines worker mobility, production (input–output) and firm-ownership data into a shared latent representation of industries. Applied to three decades of Swedish data, the resulting opportunity-density measure is associated with industry entry, start-ups and lower exit.",
+      "links": [
+        {
+          "label": "arXiv:2612.06239",
+          "url": "https://arxiv.org/abs/2612.06239"
+        },
+        {
+          "label": "Code and data",
+          "url": "https://github.com/PhilippStark/LatentIndustryRepresentations"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "AI & Data in Social Science Research, Lund University",
+      "text": "Co-organised this event on what AI and new data can contribute to social-science research, together with the Lund Social Science Methods Centre, SESAC and the Hägerstrand Lab, and presented our work on Ethiopia's local food environments through multimodal foundation models. Thank you to all speakers and participants for the talks and discussions.",
+      "links": [
+        {
+          "label": "LinkedIn post",
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7534347260579487744/"
+        },
+        {
+          "label": "Thank-you post",
+          "url": "https://www.linkedin.com/feed/update/urn:li:share:7534335204849811457/"
+        }
+      ],
+      "images": [
+        {
+          "src": "img/2026-12-ai-data-social-science.jpg",
+          "alt": "Two talks in a lecture hall at Lund University during AI & Data in Social Science Research, December 2026: one slide on Torsten Hägerstrand and time geography, one on petabytes of Earth-observation data."
+        },
+        {
+          "src": "img/2026-12-ai-data-social-science-thank-you.jpg",
+          "alt": "Thank-you graphic for AI & Data in Social Science Research with the event's speakers, jointly organised by the Social Science Methods Centre, SESAC and the Hägerstrand Lab."
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "EU-SPRI Autumn School 2026",
+      "text": "Co-organised and taught at the school on Responsible AI for Science, Technology, Innovation, and Policy in Lund.",
+      "links": [
+        {
+          "label": "LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/philipp-stark-research_i-am-very-glad-to-be-part-of-the-organizing-activity-7462507078381658112-eNUT"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "ACM CHI 2026 Honorable Mention",
+      "text": "Recognised for collaborative research on how avatar appearance shapes perceptions of fairness in AI-based hiring.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1145/3772318.3790379"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "Earth-observation embeddings across wildfires",
+      "text": "arXiv preprint testing whether frozen TESSERA and AlphaEarth embeddings that map burned areas well inside one fire still work on a fire elsewhere, and what restores performance when they do not.",
+      "links": [
+        {
+          "label": "arXiv:2609.34602",
+          "url": "https://arxiv.org/abs/2609.34602"
+        }
+      ]
+    },
+    {
+      "date": "2026",
+      "title": "Research funding",
+      "text": "Principal investigator on an AI Lund project and co-principal investigator on a Crafoord Foundation project studying regional debates on the green transition.",
+      "links": []
+    }
+  ]
+}
