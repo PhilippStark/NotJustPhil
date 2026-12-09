@@ -1,6 +1,6 @@
 # Philipp Stark
 
-> Philipp Stark is a computer scientist and machine-learning researcher working in the social sciences, particularly human and economic geography, at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. His work spans representation learning, foundation models, multimodal data capture, and knowledge discovery and data mining, applied to register data, text, images, networks and Earth-observation data to study mobility, regional development, labour markets, public health and sustainability. It connects to computational social science and GeoAI.
+> Philipp Stark is an interdisciplinary researcher at Lund University, Sweden, trained as a computer scientist and working as a machine-learning researcher in the social sciences, particularly human and economic geography. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. His work spans representation learning, foundation models, multimodal data capture, and knowledge discovery and data mining, applied to register data, text, images, networks and Earth-observation data to study mobility, regional development, labour markets, public health and sustainability. It connects to computational social science and GeoAI.
 
 - Position: Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab, Department of Human Geography, Lund University, Sweden
 - Lab: [Hägerstrand Lab](https://hagerstrandlab.se/) (co-founder and head)
