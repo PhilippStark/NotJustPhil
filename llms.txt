@@ -1,12 +1,11 @@
 # Philipp Stark
 
-> Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab, and a member of the Nordic Society for Computational Social Science (NoSoCSS). He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.
+> Philipp Stark is a computer scientist and machine-learning researcher working in the social sciences, particularly human and economic geography, at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. His work spans representation learning, foundation models, multimodal data capture, and knowledge discovery and data mining, applied to register data, text, images, networks and Earth-observation data to study mobility, regional development, labour markets, public health and sustainability. It connects to computational social science and GeoAI.
 
 - Position: Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab, Department of Human Geography, Lund University, Sweden
 - Lab: [Hägerstrand Lab](https://hagerstrandlab.se/) (co-founder and head)
-- Membership: Member of the [Nordic Society for Computational Social Science (NoSoCSS)](https://nosocss.org/)
 - Education: Dr. rer. nat. (Computer Science), 2024, University of Tübingen
-- Research topics: Computational social science; Representation learning; Multi-view representation learning; Foundation models; GeoAI; Earth observation embeddings; Swedish register data; Residential and labour mobility; Regional opportunity spaces and industrial path development; Vision-language models; Local food environments; Causal representation learning; Eye tracking; Virtual reality; Spatial data analysis; Human geography
+- Research topics: Machine learning; Representation learning; Multi-view representation learning; Foundation models; Knowledge discovery and data mining; Multimodal data capture; GeoAI; Earth observation embeddings; Computational social science; Economic geography; Human geography; Swedish register data; Residential and labour mobility; Regional opportunity spaces and industrial path development; Vision-language models; Local food environments; Causal representation learning; Eye tracking; Virtual reality
 - Identity note: Philipp Stark (spelled with two p's) of Lund University, Department of Human Geography; doctorate in computer science from the University of Tübingen (2024) on eye tracking and virtual-reality learning. Not to be confused with the statistician Philip B. Stark (UC Berkeley).
 - Website: https://philippstark.github.io/NotJustPhil/
 
@@ -20,9 +19,22 @@
 - [LinkedIn](https://www.linkedin.com/in/philipp-stark-research/)
 - [ResearchGate](https://www.researchgate.net/profile/Philipp-Stark-4)
 
+## Affiliations and networks
+
+- [Department of Human Geography](https://www.keg.lu.se/en): Postdoctoral fellow (Lund University)
+- [Hägerstrand Lab](https://hagerstrandlab.se/): Co-founder and head (Lund University)
+- [AI Lund](https://www.ai.lu.se/philipp-stark): Member of Lund University's network for research, education and innovation in AI (Lund University)
+- [CIRCLE – Centre for Innovation Research](https://www.circle.lu.se/): Associated member (Lund University)
+- [Lund Social Science Methods Centre, Computational Social Science](https://www.sam.lu.se/en/research/lund-social-science-methods-centre/computational-social-science): Affiliated researcher (Lund University)
+- [SESAC – Swedish Competence Centre for Satellite Enabled Social Science Analytics](https://sesac.se): Affiliated researcher (Sweden and the Nordics)
+- [Nordic Society for Computational Social Science (NoSoCSS)](https://nosocss.org/members.html): Member (Sweden and the Nordics)
+- [Climate AI Nordics (RISE Research Institutes of Sweden)](https://climateainordics.com/): Affiliated researcher (Sweden and the Nordics)
+- [LEAD Graduate School & Research Network, University of Tübingen](https://uni-tuebingen.de/en/research/core-research/lead-graduate-school-research-network/): Alumnus (doctoral candidate) (Germany)
+- [Society for Empirical Educational Research (GEBF)](https://www.gebf-ev.de/): Associate member (Germany)
+
 ## Latest news
 
-- **Awarded the Tore Browaldh research stipend** (2026). I am very grateful to have been awarded a competitive Tore Browaldh research stipend from the Tore Browaldh Foundation and the Jan Wallander and Tom Hedelius Foundation (Handelsbanken's research foundations). From January 2027, it funds my research in human geography at Lund University, potentially for up to five years.
+- **Awarded the Tore Browaldh research stipend** (2026). I am very grateful to have been awarded a competitive Tore Browaldh research stipend from the Tore Browaldh Foundation and the Jan Wallander and Tom Hedelius Foundation (Handelsbanken's research foundations). From January 2027, potentially for up to five years, it lets me continue developing machine-learning methods for economic geography across research projects on regional development, labour markets and sustainability, including linking satellite imagery with socio-economic and register data, and continue leading the Hägerstrand Lab and building its computational methods and research infrastructure.
 - **New arXiv preprint: multi-view representation learning for regional opportunity spaces** (2026-12-03). A self-supervised framework that combines worker mobility, production (input–output) and firm-ownership data into a shared latent representation of industries. Applied to three decades of Swedish data, the resulting opportunity-density measure is associated with industry entry, start-ups and lower exit. [arXiv:2612.06239](https://arxiv.org/abs/2612.06239) [Code and data](https://github.com/PhilippStark/LatentIndustryRepresentations)
 - **AI & Data in Social Science Research, Lund University** (2026-12-02). Co-organised this event on what AI and new data can contribute to social-science research, together with the Lund Social Science Methods Centre, SESAC and the Hägerstrand Lab, and presented our work on Ethiopia's local food environments through multimodal foundation models. Thank you to all speakers and participants for the talks and discussions. [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:share:7534347260579487744/) [Thank-you post](https://www.linkedin.com/feed/update/urn:li:share:7534335204849811457/)
 - **EU-SPRI Autumn School 2026** (2026). Co-organised and taught at the school on Responsible AI for Science, Technology, Innovation, and Policy in Lund. [LinkedIn announcement](https://www.linkedin.com/posts/philipp-stark-research_i-am-very-glad-to-be-part-of-the-organizing-activity-7462507078381658112-eNUT)

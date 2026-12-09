@@ -7,7 +7,7 @@
   "familyName": "Stark",
   "honorificPrefix": "Dr. rer. nat.",
   "jobTitle": "Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab",
-  "summary": "Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab, and a member of the Nordic Society for Computational Social Science (NoSoCSS). He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.",
+  "summary": "Philipp Stark is a computer scientist and machine-learning researcher working in the social sciences, particularly human and economic geography, at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. His work spans representation learning, foundation models, multimodal data capture, and knowledge discovery and data mining, applied to register data, text, images, networks and Earth-observation data to study mobility, regional development, labour markets, public health and sustainability. It connects to computational social science and GeoAI.",
   "disambiguation": "Philipp Stark (spelled with two p's) of Lund University, Department of Human Geography; doctorate in computer science from the University of Tübingen (2024) on eye tracking and virtual-reality learning. Not to be confused with the statistician Philip B. Stark (UC Berkeley).",
   "image": "photo.jpg",
   "worksFor": {
@@ -33,12 +33,17 @@
     "addressCountry": "SE"
   },
   "knowsAbout": [
-    "Computational social science",
+    "Machine learning",
     "Representation learning",
     "Multi-view representation learning",
     "Foundation models",
+    "Knowledge discovery and data mining",
+    "Multimodal data capture",
     "GeoAI",
     "Earth observation embeddings",
+    "Computational social science",
+    "Economic geography",
+    "Human geography",
     "Swedish register data",
     "Residential and labour mobility",
     "Regional opportunity spaces and industrial path development",
@@ -46,9 +51,7 @@
     "Local food environments",
     "Causal representation learning",
     "Eye tracking",
-    "Virtual reality",
-    "Spatial data analysis",
-    "Human geography"
+    "Virtual reality"
   ],
   "profiles": [
     {
@@ -80,7 +83,7 @@
     {
       "date": "2026",
       "title": "Awarded the Tore Browaldh research stipend",
-      "text": "I am very grateful to have been awarded a competitive Tore Browaldh research stipend from the Tore Browaldh Foundation and the Jan Wallander and Tom Hedelius Foundation (Handelsbanken's research foundations). From January 2027, it funds my research in human geography at Lund University, potentially for up to five years.",
+      "text": "I am very grateful to have been awarded a competitive Tore Browaldh research stipend from the Tore Browaldh Foundation and the Jan Wallander and Tom Hedelius Foundation (Handelsbanken's research foundations). From January 2027, potentially for up to five years, it lets me continue developing machine-learning methods for economic geography across research projects on regional development, labour markets and sustainability, including linking satellite imagery with socio-economic and register data, and continue leading the Hägerstrand Lab and building its computational methods and research infrastructure.",
       "links": []
     },
     {
@@ -163,11 +166,67 @@
       "links": []
     }
   ],
-  "memberships": [
+  "affiliations": [
     {
+      "group": "Lund University",
+      "name": "Department of Human Geography",
+      "url": "https://www.keg.lu.se/en",
+      "role": "Postdoctoral fellow"
+    },
+    {
+      "group": "Lund University",
+      "name": "Hägerstrand Lab",
+      "url": "https://hagerstrandlab.se/",
+      "role": "Co-founder and head"
+    },
+    {
+      "group": "Lund University",
+      "name": "AI Lund",
+      "url": "https://www.ai.lu.se/philipp-stark",
+      "role": "Member of Lund University's network for research, education and innovation in AI"
+    },
+    {
+      "group": "Lund University",
+      "name": "CIRCLE – Centre for Innovation Research",
+      "url": "https://www.circle.lu.se/",
+      "role": "Associated member"
+    },
+    {
+      "group": "Lund University",
+      "name": "Lund Social Science Methods Centre, Computational Social Science",
+      "url": "https://www.sam.lu.se/en/research/lund-social-science-methods-centre/computational-social-science",
+      "role": "Affiliated researcher"
+    },
+    {
+      "group": "Sweden and the Nordics",
+      "name": "SESAC – Swedish Competence Centre for Satellite Enabled Social Science Analytics",
+      "url": "https://sesac.se",
+      "role": "Affiliated researcher"
+    },
+    {
+      "group": "Sweden and the Nordics",
       "name": "Nordic Society for Computational Social Science (NoSoCSS)",
-      "url": "https://nosocss.org/",
+      "url": "https://nosocss.org/members.html",
       "role": "Member"
+    },
+    {
+      "group": "Sweden and the Nordics",
+      "name": "Climate AI Nordics (RISE Research Institutes of Sweden)",
+      "url": "https://climateainordics.com/",
+      "role": "Affiliated researcher"
+    },
+    {
+      "group": "Germany",
+      "name": "LEAD Graduate School & Research Network, University of Tübingen",
+      "url": "https://uni-tuebingen.de/en/research/core-research/lead-graduate-school-research-network/",
+      "role": "Alumnus (doctoral candidate)",
+      "former": true
+    },
+    {
+      "group": "Germany",
+      "name": "Society for Empirical Educational Research (GEBF)",
+      "url": "https://www.gebf-ev.de/",
+      "role": "Associate member"
     }
   ]
 }

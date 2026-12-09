@@ -54,6 +54,13 @@ function build() {
   });
   html = between(html, 'NEWS', `\n          ${news.join('\n          ')}\n          `);
 
+  // ── Affiliations ─────────────────────────────────────
+  const groups = [...new Set((profile.affiliations || []).map(a => a.group))];
+  const affHtml = groups.map(g => `<div class="aff-group"><h3 class="aff-group-title">${esc(g)}</h3><ul class="aff-list">\n          ${
+    profile.affiliations.filter(a => a.group === g).map(a => `<li class="aff-item"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.name)}</a><span class="aff-role">${esc(a.role)}</span></li>`).join('\n          ')
+  }\n        </ul></div>`);
+  html = between(html, 'AFFILIATIONS', `\n      ${affHtml.join('\n      ')}\n      `);
+
   // ── Publications (static HTML, readable without JavaScript) ──
   const years = [...new Set(pubs.map(p => p.year))].sort((a, b) => b - a);
   const pubHtml = years.map(year => {
@@ -79,9 +86,9 @@ function build() {
     url: site, image: site + profile.image,
     worksFor: { '@type': 'CollegeOrUniversity', name: profile.worksFor.name, url: profile.worksFor.url, sameAs: profile.worksFor.ror,
       department: { '@type': 'Organization', name: profile.worksFor.department + ', ' + profile.worksFor.name } },
-    memberOf: [{ '@type': 'ResearchOrganization', name: profile.lab.name, url: profile.lab.url }]
-      .concat((profile.memberships || []).map(m => ({ '@type': 'Organization', name: m.name, url: m.url }))),
-    alumniOf: { '@type': 'CollegeOrUniversity', name: profile.alumniOf.name, sameAs: profile.alumniOf.ror },
+    memberOf: (profile.affiliations || []).filter(a => !a.former).map(a => ({ '@type': 'Organization', name: a.name, url: a.url, description: a.role })),
+    alumniOf: [{ '@type': 'CollegeOrUniversity', name: profile.alumniOf.name, sameAs: profile.alumniOf.ror }]
+      .concat((profile.affiliations || []).filter(a => a.former).map(a => ({ '@type': 'Organization', name: a.name, url: a.url }))),
     workLocation: { '@type': 'Place', address: Object.assign({ '@type': 'PostalAddress' }, profile.address) },
     knowsAbout: profile.knowsAbout,
     sameAs
@@ -126,7 +133,6 @@ function build() {
   md.push(`# ${profile.name}`, '', `> ${profile.summary}`, '');
   md.push(`- Position: ${profile.jobTitle}, ${profile.worksFor.department}, ${profile.worksFor.name}, Sweden`);
   md.push(`- Lab: [${profile.lab.name}](${profile.lab.url}) (${profile.lab.role.toLowerCase()})`);
-  (profile.memberships || []).forEach(m => md.push(`- Membership: ${m.role} of the [${m.name}](${m.url})`));
   md.push(`- Education: ${profile.alumniOf.degree}, ${profile.alumniOf.name}`);
   md.push(`- Research topics: ${profile.knowsAbout.join('; ')}`);
   md.push(`- Identity note: ${profile.disambiguation}`);
@@ -134,6 +140,8 @@ function build() {
   md.push('## Profiles', '');
   if (profile.orcid) md.push(`- [ORCID](${profile.orcid})`);
   profile.profiles.forEach(p => md.push(`- [${p.label}](${p.url})`));
+  md.push('', '## Affiliations and networks', '');
+  (profile.affiliations || []).forEach(a => md.push(`- [${a.name}](${a.url}): ${a.role} (${a.group})`));
   md.push('', '## Latest news', '');
   profile.news.forEach(n => md.push(`- **${n.title}** (${n.date}). ${n.text}${(n.links || []).map(l => ` [${l.label}](${l.url})`).join('')}`));
   md.push('', '## Research', '', research, '');
