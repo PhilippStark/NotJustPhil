@@ -79,7 +79,8 @@ function build() {
     url: site, image: site + profile.image,
     worksFor: { '@type': 'CollegeOrUniversity', name: profile.worksFor.name, url: profile.worksFor.url, sameAs: profile.worksFor.ror,
       department: { '@type': 'Organization', name: profile.worksFor.department + ', ' + profile.worksFor.name } },
-    memberOf: { '@type': 'ResearchOrganization', name: profile.lab.name, url: profile.lab.url },
+    memberOf: [{ '@type': 'ResearchOrganization', name: profile.lab.name, url: profile.lab.url }]
+      .concat((profile.memberships || []).map(m => ({ '@type': 'Organization', name: m.name, url: m.url }))),
     alumniOf: { '@type': 'CollegeOrUniversity', name: profile.alumniOf.name, sameAs: profile.alumniOf.ror },
     workLocation: { '@type': 'Place', address: Object.assign({ '@type': 'PostalAddress' }, profile.address) },
     knowsAbout: profile.knowsAbout,
@@ -125,6 +126,7 @@ function build() {
   md.push(`# ${profile.name}`, '', `> ${profile.summary}`, '');
   md.push(`- Position: ${profile.jobTitle}, ${profile.worksFor.department}, ${profile.worksFor.name}, Sweden`);
   md.push(`- Lab: [${profile.lab.name}](${profile.lab.url}) (${profile.lab.role.toLowerCase()})`);
+  (profile.memberships || []).forEach(m => md.push(`- Membership: ${m.role} of the [${m.name}](${m.url})`));
   md.push(`- Education: ${profile.alumniOf.degree}, ${profile.alumniOf.name}`);
   md.push(`- Research topics: ${profile.knowsAbout.join('; ')}`);
   md.push(`- Identity note: ${profile.disambiguation}`);

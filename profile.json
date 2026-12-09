@@ -7,7 +7,7 @@
   "familyName": "Stark",
   "honorificPrefix": "Dr. rer. nat.",
   "jobTitle": "Postdoctoral Fellow in Human Geography and Head of the Hägerstrand Lab",
-  "summary": "Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab. He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.",
+  "summary": "Philipp Stark is a computational social scientist and computer scientist at Lund University, Sweden. He is a postdoctoral fellow in the Department of Human Geography, where he co-founded and leads the Hägerstrand Lab, and a member of the Nordic Society for Computational Social Science (NoSoCSS). He develops machine-learning methods, in particular representation learning and foundation models, that bring register data, text, images, networks and Earth-observation data into social-science research on mobility, regional development, public health and the green transition.",
   "disambiguation": "Philipp Stark (spelled with two p's) of Lund University, Department of Human Geography; doctorate in computer science from the University of Tübingen (2024) on eye tracking and virtual-reality learning. Not to be confused with the statistician Philip B. Stark (UC Berkeley).",
   "image": "photo.jpg",
   "worksFor": {
@@ -79,8 +79,8 @@
   "news": [
     {
       "date": "2026",
-      "title": "Awarded the five-year Browaldh research stipend",
-      "text": "I am very grateful to have been awarded a competitive personal research stipend from the Handelsbanken research foundations (Jan Wallander and Tom Hedelius Foundation and Tore Browaldh Foundation). From January 2027, it funds five years of my research in human geography at Lund University.",
+      "title": "Awarded the Tore Browaldh research stipend",
+      "text": "I am very grateful to have been awarded a competitive Tore Browaldh research stipend from the Tore Browaldh Foundation and the Jan Wallander and Tom Hedelius Foundation (Handelsbanken's research foundations). From January 2027, it funds my research in human geography at Lund University, potentially for up to five years.",
       "links": []
     },
     {
@@ -161,6 +161,13 @@
       "title": "Research funding",
       "text": "Principal investigator on an AI Lund project and co-principal investigator on a Crafoord Foundation project studying regional debates on the green transition.",
       "links": []
+    }
+  ],
+  "memberships": [
+    {
+      "name": "Nordic Society for Computational Social Science (NoSoCSS)",
+      "url": "https://nosocss.org/",
+      "role": "Member"
     }
   ]
 }
